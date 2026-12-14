@@ -1,0 +1,8 @@
+Fehlerbericht Roboter
+Anzahl Fehler:
+4
+Fehlerzeilen:
+2026-12-14 08:01:12 ERROR motor_links: Ueberstrom 8.2 A
+2026-12-14 08:04:01 ERROR kamera: Verbindung verloren
+2026-12-14 08:05:20 ERROR motor_links: Ueberstrom 8.5 A
+2026-12-14 08:05:21 ERROR system: Not-Halt ausgeloest

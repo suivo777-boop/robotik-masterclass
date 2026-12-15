@@ -1,0 +1,18 @@
+=== Diagnose von LAPTOP-GQ58HN4J, 2026-12-15 18:58 ===
+--- Laufzeit seit Start ---
+up 47 minutes
+--- Speicherplatz ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  2.4G  954G   1% /
+--- Arbeitsspeicher ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       451Mi       3.2Gi       4.0Mi       225Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
+--- Fehler im Roboter-Log ---
+4
+--- Letzen 3 Zeilen im ROboter-Log ---
+2026-12-14 08:05:20 ERROR motor_links: Ueberstrom 8.5 A
+2026-12-14 08:05:21 ERROR system: Not-Halt ausgeloest
+2026-12-14 08:05:21 INFO  system: Roboter gestoppt
+--- Warnungen im Roboter-Log ---
+3

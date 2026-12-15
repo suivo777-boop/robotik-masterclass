@@ -1,0 +1,1 @@
+echo "Motor wird gestartet"
